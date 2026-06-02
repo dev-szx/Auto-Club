@@ -1,0 +1,211 @@
+/*CSS Reset*/
+/* Configurações Globais */
+:root {
+    --laranja: #e8491d;
+    --grafite: #1a1a1a;
+    --cinza-claro: #f4f4f4;
+    --branco: #ffffff;
+    --prata: #bdc3c7;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    background-color: var(--cinza-claro);
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--grafite);
+    color: var(--branco);
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid var(--laranja);
+}
+
+header h1 {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--prata);
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    filter: drop-shadow(0px 5px 15px rgba(0,0,0,0.5));
+}
+
+/* Navegação */
+nav {
+    margin-top: 25px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+nav ul li a:hover {
+    color: var(--laranja);
+    border-bottom: 2px solid var(--laranja);
+}
+
+/* Conteúdo Principal */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: var(--branco);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: var(--grafite);
+    border-left: 6px solid var(--laranja);
+    padding-left: 15px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+h3 {
+    color: var(--laranja);
+    margin-top: 0;
+}
+
+article {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+article:last-child {
+    border-bottom: none;
+}
+
+/* Estilização do link "Ver mais" como o botão que criamos */
+article a {
+    display: inline-block;
+    background-color: var(--grafite);
+    color: var(--branco);
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    border: 1px solid var(--laranja);
+}
+
+article a:hover {
+    background-color: var(--laranja);
+    transform: scale(1.05);
+}
+
+/* Área do Piloto (Cadastro) */
+.registro-container {
+    background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.registro-box {
+    background: white;
+    color: #333;
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.registro-header img {
+    display: block;
+    margin: 0 auto;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.opcoes-extras {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    margin: 15px 0;
+}
+
+.btn-registrar {
+    width: 100%;
+    background: var(--laranja);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 0 #b33615;
+    transition: 0.2s;
+}
+
+.btn-registrar:active {
+    transform: translateY(3px);
+    box-shadow: none;
+}
+
+/* Rodapé */
+footer {
+    background: var(--grafite);
+    color: var(--prata);
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 0.9rem;
+    border-top: 3px solid var(--laranja);
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
